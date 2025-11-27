@@ -1,0 +1,45 @@
+.container{
+    width: 1177px;
+}
+
+@media (max-width: 1420px) {
+    .container {
+        width: 977px;
+    }
+}
+
+@media (max-width: 1280px) {
+    .container {
+        width: 900px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        width: auto;
+        padding-inline: 40px;
+    }
+}
+
+.wide-container {
+    width: 1440px;
+}
+
+/*@media (max-width: 1420px) {*/
+/*    .wide-container {*/
+/*        width: 1220px;*/
+/*    }*/
+/*}*/
+
+/*@media (max-width: 1280px) {*/
+/*    .wide-container {*/
+/*        width: 1120px;*/
+/*    }*/
+/*}*/
+
+@media (max-width: 1024px) {
+    .wide-container {
+        width: auto;
+        padding-inline: 40px;
+    }
+}

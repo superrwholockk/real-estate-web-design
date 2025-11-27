@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="container.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+<header class="container">
+    <figure>
+        <img src="./assets/site-logo.svg" alt="logo">
+    </figure>
+    <nav>
+        <ul class="nav-list">
+            <li><a class="nav-link" href="#">Top offers</a></li>
+            <li><a class="nav-link" href="#">Search in offers</a></li>
+            <li><a class="nav-link" href="#">References</a></li>
+            <li><a class="nav-link" href="#">About us</a></li>
+            <li><a class="nav-link" href="#">Our team</a></li>
+        </ul>
+    </nav>
+    <button class="nav-button">Contact us</button>
+
+    <div class="burger-menu">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+    </div>
+</header>
+
+<section class="modern-living-section container">
+    <div class="modern-living-content">
+        <div class="modern-living-text">
+            <h1 class="modern-living-title">Modern living for everyone</h1>
+            <div>
+                <p class="modern-living-description">We provide a complete service for the sale, purchase or rental of
+                    real estate. We have been operating in Madrid and Barcelona more than 15 years.</p>
+            </div>
+        </div>
+        <div class="search-container">
+            <select class="property-type">
+                <option>Property type</option>
+                <option>House</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+            </select>
+
+            <div class="location-wrapper">
+                <img src="./assets/location-icon.png" alt="location icon">
+                <input placeholder="Search of location" type="text" name="search" id="search">
+            </div>
+
+            <div class="search-btn-wrapper">
+                <img class="search-icon" src="./assets/search-icon.svg" alt="search icon">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </div>
+    <div class="modern-living-banner-wrapper">
+        <figure>
+            <img class="modern-living-banner" src="./assets/house-picture.png" alt="house picture">
+        </figure>
+        <figure>
+            <img class="dotted-banner" src="./assets/dott.png" alt="background banner">
+        </figure>
+    </div>
+</section>
+
+<section class="top-offers-section wide-container">
+    <div class="top-offers-section-mini container container">
+        <h2 class="offers-title">Top offers</h2>
+        <div class="show-offers-wrapper">
+            <div class="show-offers-text">
+                <p>Fulfill your career dreams, enjoy all the achievements of the city center and luxury housing to the
+                    fullest.</p>
+            </div>
+            <button class="offers-button">Show all offers</button>
+        </div>
+        <div class="offers-section-line"></div>
+        <div class="offers-cards">
+            <div class="offers-card">
+                <figure>
+                    <img class="card-banner" src="./assets/offers-banner1.png" alt="card-image">
+                </figure>
+                <h3 class="card-title">Large 4-room apartment with a beautiful terrace</h3>
+                <div>
+                    <p class="price">320 000€</p>
+                </div>
+                <div>
+                    <p class="address">Barcelona IX.</p>
+                </div>
+            </div>
+
+            <div class="offers-card">
+                <figure>
+                    <img class="card-banner" src="./assets/offers-banner2.png" alt="card-image">
+                </figure>
+                <h3 class="card-title">5i large design apartment with terrace</h3>
+                <div>
+                    <p class="price">280 000€</p>
+                </div>
+                <div>
+                    <p class="address">Madrid VI.</p>
+                </div>
+            </div>
+
+            <div class="offers-card">
+                <figure>
+                    <img class="card-banner" src="./assets/offers-banner1.png" alt="card-image">
+                </figure>
+                <h3 class="card-title">3-room apartment with a beautiful terrace</h3>
+                <div>
+                    <p class="price">350 000€</p>
+                </div>
+                <div>
+                    <p class="address">Madrid II.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
